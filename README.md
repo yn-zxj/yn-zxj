@@ -1,8 +1,7 @@
 <h1 align="center">yn-zxj</h1>
 
 <p align="center">
-  <b>Java 后端 · AI Agent 工程化 · 深圳</b><br/>
-  <sub>5 年 Java 后端经验 ｜ 近 2 年 RAG 知识库与 Multi-Agent 运维平台内部自研 ｜ 独立交付三个已发布个人项目</sub>
+  <b>全栈 · AI Agent 工程化 · 深圳</b><br/>
 </p>
 
 <p align="center">
