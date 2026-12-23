@@ -21,12 +21,12 @@
 ## 精选项目
 
 <p align="center">
-  <a href="https://github.com/yn-zxj/still">
+  <a href="https://github.com/ansermail/anser">
     <picture>
-      <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="assets/projects/cards/still-tall-dark.jpg" />
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cards/still-wide-dark.jpg" />
-      <source media="(max-width: 820px)" srcset="assets/projects/cards/still-tall.jpg" />
-      <img src="assets/projects/cards/still-wide.jpg" width="100%" alt="息间 Still｜原生 macOS 用眼监控、休息提醒与个人跟练，菜单栏常驻，数据完全本地存储｜SwiftUI · AppKit · Core Data" />
+      <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="assets/projects/cards/anser-tall-dark.jpg" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cards/anser-wide-dark.jpg" />
+      <source media="(max-width: 820px)" srcset="assets/projects/cards/anser-tall.jpg" />
+      <img src="assets/projects/cards/anser-wide.jpg" width="100%" alt="雁信 Anser｜多账号邮件客户端，本地存储与统一收件箱，支持 macOS 与 Windows｜Tauri 2 · Rust · React · TypeScript" />
     </picture>
   </a>
 </p>
@@ -45,6 +45,18 @@
 <br/>
 
 <p align="center">
+  <a href="https://github.com/yn-zxj/still">
+    <picture>
+      <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="assets/projects/cards/still-tall-dark.jpg" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cards/still-wide-dark.jpg" />
+      <source media="(max-width: 820px)" srcset="assets/projects/cards/still-tall.jpg" />
+      <img src="assets/projects/cards/still-wide.jpg" width="100%" alt="息间 Still｜原生 macOS 用眼监控、休息提醒与个人跟练，菜单栏常驻，数据完全本地存储｜SwiftUI · AppKit · Core Data" />
+    </picture>
+  </a>
+</p>
+<br/>
+
+<p align="center">
   <a href="https://github.com/yn-zxj/sup">
     <picture>
       <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="assets/projects/cards/sup-tall-dark.jpg" />
@@ -57,23 +69,12 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/ansermail/anser">
-    <picture>
-      <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="assets/projects/cards/anser-tall-dark.jpg" />
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cards/anser-wide-dark.jpg" />
-      <source media="(max-width: 820px)" srcset="assets/projects/cards/anser-tall.jpg" />
-      <img src="assets/projects/cards/anser-wide.jpg" width="100%" alt="雁信 Anser｜多账号邮件客户端，本地存储与统一收件箱，macOS 已发布｜Tauri 2 · Rust · React · TypeScript" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://doc.bt66.cn">
+  <a href="https://notes.bt66.cn/">
     <picture>
       <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="assets/projects/cards/blog-tall-dark.jpg" />
       <source media="(prefers-color-scheme: dark)" srcset="assets/projects/cards/blog-wide-dark.jpg" />
       <source media="(max-width: 820px)" srcset="assets/projects/cards/blog-tall.jpg" />
-      <img src="assets/projects/cards/blog-wide.jpg" width="100%" alt="个人博客｜技术学习笔记：Java 后端、前端、AI｜VuePress 2 · Theme Hope" />
+      <img src="assets/projects/cards/blog-wide.jpg" width="100%" alt="个人博客 · 知栈｜技术学习笔记：Java 后端、前端、AI｜Next.js · Fumadocs" />
     </picture>
   </a>
 </p>
@@ -92,4 +93,4 @@
 
 ## 联系
 
-[ynzxj@qq.com](mailto:ynzxj@qq.com) · [个人博客](https://doc.bt66.cn) · [GitHub](https://github.com/yn-zxj)
+[ynzxj@qq.com](mailto:ynzxj@qq.com) · [个人博客](https://notes.bt66.cn/) · [GitHub](https://github.com/yn-zxj)
